@@ -17,6 +17,10 @@ spec:
       labels:
         app: user-backend-deployment-label
     spec:
+      # Use the node network to reach external PostgreSQL and Redis endpoints.
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
+
       # Init containers run before app containers
       # Ensures database migrations complete before app starts
       initContainers:

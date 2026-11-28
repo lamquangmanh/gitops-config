@@ -17,6 +17,10 @@ spec:
       labels:
         app: user-bff-deployment-label
     spec:
+      # Use the node network to reach the external Redis endpoint.
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
+
       containers:
         - name: user-bff-deployment
           image: deployment-image

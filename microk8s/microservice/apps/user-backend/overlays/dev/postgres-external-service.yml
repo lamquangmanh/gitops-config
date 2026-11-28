@@ -17,6 +17,6 @@ metadata:
   namespace: dev
 subsets:
   - addresses:
-      - ip: 192.168.1.10
+      - ip: 192.168.1.39
     ports:
       - port: 5432

@@ -20,7 +20,7 @@ data:
       host: postgres-external.dev.svc.cluster.local
       port: 5432
       user: postgres
-      password: azQwSxEdcrfVgtb
+      password: postgres
       name: user_service
       ssl_mode: disable
 
@@ -36,4 +36,4 @@ data:
     jwt:
       secret: zaqwsxcdeRFVvFrTgb
       expiry_seconds: 86400
-  DB_URL: 'postgresql://postgres:azQwSxEdcrfVgtb@postgres-external.dev.svc.cluster.local:5432/user_service?sslmode=disable'
+  DB_URL: 'postgresql://postgres:postgres@postgres-external.dev.svc.cluster.local:5432/user_service?sslmode=disable'
