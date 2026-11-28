@@ -17,7 +17,7 @@ data:
       port: 5001
 
     database:
-      host: postgres-external.dev.svc.cluster.local
+      host: postgres-external
       port: 5432
       user: postgres
       password: postgres
@@ -25,7 +25,7 @@ data:
       ssl_mode: disable
 
     redis:
-      host: redis-external.dev.svc.cluster.local
+      host: redis-external
       port: 6379
       password: redis123
 
@@ -36,4 +36,4 @@ data:
     jwt:
       secret: zaqwsxcdeRFVvFrTgb
       expiry_seconds: 86400
-  DB_URL: 'postgresql://postgres:postgres@postgres-external.dev.svc.cluster.local:5432/user_service?sslmode=disable'
+  DB_URL: 'postgresql://postgres:postgres@postgres-external:5432/user_service?sslmode=disable'
