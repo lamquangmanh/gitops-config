@@ -10,7 +10,6 @@ spec:
           - list:
               elements:
                 - app: user-fe
-                - app: user-be
                 - app: user-bff
                 - app: user-backend
           - list:

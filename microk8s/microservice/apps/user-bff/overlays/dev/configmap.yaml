@@ -6,11 +6,11 @@ metadata:
 data:
   NODE_ENV: development
   PORT: '4000'
-  BE_HTTP_URL: 'http://user-be-svc.dev.svc.cluster.local:5001'
-  BE_GRPC_URL: 'user-be-svc.dev.svc.cluster.local:5000'
+  BE_HTTP_URL: 'http://user-backend-svc.dev.svc.cluster.local:5001'
+  BE_GRPC_URL: 'user-backend-svc.dev.svc.cluster.local:5000'
   GRAPHQL_PLAYGROUND_ENABLED: 'false'
   JWT_SECRET: 'zaqwsxcdeRFVvFrTgb'
-  REDIS_HOST: 'redis-external'
+  REDIS_HOST: 'redis-external.dev.svc.cluster.local'
   REDIS_PORT: '6379'
   REDIS_PASS: 'redis123'
   REDIS_DB: '0'
