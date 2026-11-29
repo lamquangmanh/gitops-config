@@ -17,4 +17,4 @@ resources:
 images:
 - name: deployment-image
   newName: quangmanhlam/user-backend-dev
-  newTag: 7508a34e012c5ba98d82b7aee4b178354f93487f
+  newTag: 7bd9afb1c45fb8cf37c171c2711de6b81cd81edc
