@@ -15,4 +15,4 @@ resources:
 images:
 - name: deployment-image
   newName: quangmanhlam/user-bff-dev
-  newTag: a0193b23098b3a916ecba63a3ef487ae976a2d24
+  newTag: e4ce7fef5153bb1b17de3da3ae2494018145ce83
