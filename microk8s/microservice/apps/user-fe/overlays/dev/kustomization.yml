@@ -17,4 +17,4 @@ resources:
 images:
 - name: deployment-image
   newName: quangmanhlam/user-fe-dev
-  newTag: 1be248e85affc3d478e9ba52219338246ff5b15a
+  newTag: 36d62118b0f1a78d386d4a0fa597edb241529794
